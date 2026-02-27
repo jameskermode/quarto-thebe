@@ -1,0 +1,12 @@
+# Rendered output
+example.html
+example_files/
+test-thebe.html
+
+# Python
+.venv/
+__pycache__/
+*.pyc
+
+# OS
+.DS_Store

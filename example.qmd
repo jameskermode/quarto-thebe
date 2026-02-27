@@ -1,0 +1,43 @@
+---
+title: "quarto-thebe Test"
+format: revealjs
+filters:
+  - quarto-thebe
+thebe:
+  server-url: "http://localhost:8892"
+  server-token: "test-secret"
+  kernel-name: "python3"
+  activate: button
+---
+
+## Hello Thebe
+
+This slide has a live Python cell:
+
+```python
+print("Hello from Thebe!")
+```
+
+## Math Example
+
+```python
+import math
+x = math.pi / 4
+print(f"sin({x:.4f}) = {math.sin(x):.4f}")
+print(f"cos({x:.4f}) = {math.cos(x):.4f}")
+```
+
+## Non-Python Cell
+
+This bash cell should NOT become executable:
+
+```bash
+echo "I am a bash cell"
+```
+
+## Another Python Cell
+
+```python
+for i in range(5):
+    print(f"Square of {i} is {i**2}")
+```
